@@ -11,6 +11,17 @@ $ecofibra_is_home = is_front_page();
 <head>
 	<meta charset="<?php bloginfo( 'charset' ); ?>">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<?php
+	$ecofibra_favicon_dir = get_template_directory() . '/assets/img/icons/';
+	$ecofibra_favicon_uri = get_theme_file_uri( 'assets/img/icons/' );
+	$ecofibra_favicon_ver = file_exists( $ecofibra_favicon_dir . 'favicon.ico' ) ? filemtime( $ecofibra_favicon_dir . 'favicon.ico' ) : ECOFIBRA_VERSION;
+	?>
+	<link rel="icon" href="<?php echo esc_url( $ecofibra_favicon_uri . 'favicon.ico?ver=' . $ecofibra_favicon_ver ); ?>" sizes="any">
+	<link rel="icon" type="image/png" sizes="32x32" href="<?php echo esc_url( $ecofibra_favicon_uri . 'favicon-32x32.png?ver=' . $ecofibra_favicon_ver ); ?>">
+	<link rel="icon" type="image/png" sizes="16x16" href="<?php echo esc_url( $ecofibra_favicon_uri . 'favicon-16x16.png?ver=' . $ecofibra_favicon_ver ); ?>">
+	<link rel="apple-touch-icon" sizes="180x180" href="<?php echo esc_url( $ecofibra_favicon_uri . 'apple-touch-icon.png?ver=' . $ecofibra_favicon_ver ); ?>">
+	<link rel="manifest" href="<?php echo esc_url( $ecofibra_favicon_uri . 'site.webmanifest' ); ?>">
+	<meta name="theme-color" content="#0F172A">
 	<?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
