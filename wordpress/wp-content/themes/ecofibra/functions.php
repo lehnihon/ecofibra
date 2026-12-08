@@ -55,6 +55,31 @@ function ecofibra_assets() {
 add_action( 'wp_enqueue_scripts', 'ecofibra_assets' );
 
 /**
+ * Web fonts (Archivo + IBM Plex Sans/Mono).
+ * For production, consider self-hosting these files in assets/fonts.
+ */
+function ecofibra_fonts() {
+	wp_enqueue_style(
+		'ecofibra-fonts',
+		'https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap',
+		array(),
+		null
+	);
+}
+add_action( 'wp_enqueue_scripts', 'ecofibra_fonts', 5 );
+
+add_filter( 'wp_resource_hints', function ( $urls, $relation_type ) {
+	if ( 'preconnect' === $relation_type ) {
+		$urls[] = 'https://fonts.googleapis.com';
+		$urls[] = array(
+			'href'        => 'https://fonts.gstatic.com',
+			'crossorigin' => 'anonymous',
+		);
+	}
+	return $urls;
+}, 10, 2 );
+
+/**
  * Block content is hand-authored — avoid wpautop mangling.
  */
 remove_filter( 'the_content', 'wpautop' );
