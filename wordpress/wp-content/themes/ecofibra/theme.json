@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "820px",
+      "wideSize": "1240px"
+    },
+    "color": {
+      "custom": true,
+      "palette": [
+        { "slug": "eco", "color": "#068042", "name": "Ecofibra verde" },
+        { "slug": "eco-dark", "color": "#04562D", "name": "Ecofibra verde escuro" },
+        { "slug": "eco-soft", "color": "#E6F3EB", "name": "Ecofibra verde claro" },
+        { "slug": "gold", "color": "#EFAC1D", "name": "Ecofibra dourado" },
+        { "slug": "ink", "color": "#0F172A", "name": "Tinta" },
+        { "slug": "line", "color": "#E2E8F0", "name": "Linha" },
+        { "slug": "mist", "color": "#F8FAFC", "name": "Névoa" },
+        { "slug": "white", "color": "#FFFFFF", "name": "Branco" }
+      ]
+    },
+    "typography": {
+      "customFontSize": true,
+      "fontFamilies": [
+        { "slug": "display", "name": "Archivo", "fontFamily": "Archivo, ui-sans-serif, system-ui, sans-serif" },
+        { "slug": "sans", "name": "IBM Plex Sans", "fontFamily": "\"IBM Plex Sans\", ui-sans-serif, system-ui, sans-serif" },
+        { "slug": "mono", "name": "IBM Plex Mono", "fontFamily": "\"IBM Plex Mono\", ui-monospace, monospace" }
+      ]
+    },
+    "spacing": {
+      "units": ["px", "rem", "em", "vh", "vw", "%"]
+    }
+  }
+}

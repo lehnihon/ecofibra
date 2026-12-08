@@ -1,0 +1,25 @@
+# Local secrets
+.env
+
+# OS
+.DS_Store
+**/.DS_Store
+
+# WordPress runtime / generated
+wordpress/wp-content/uploads/
+wordpress/wp-content/plugins/
+wordpress/wp-content/upgrade/
+wordpress/wp-content/cache/
+*.log
+
+# Duplicated/oversized source media not needed for setup
+seed/media/hero.mp4
+seed/media/hero-poster.jpg
+design-reference/assets/video/hero-source.mp4
+
+# Default bundled WordPress themes (not used)
+wordpress/wp-content/themes/twenty*
+
+# Reference duplicates (theme/seed already contain the canonical media)
+design-reference/assets/video/hero.mp4
+design-reference/assets/docs/

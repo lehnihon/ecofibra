@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ecofibra — Postes e cruzetas em PRFV | Compósitos para infraestrutura</title>
+  <meta name="description" content="A Ecofibra projeta e fabrica postes e cruzetas em PRFV (fibra de vidro) para distribuição e transmissão de energia, iluminação e telecomunicações. Filament winding e pultrusão com engenharia própria, desde 2009.">
+  <meta name="theme-color" content="#0F172A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ecofibra — Compósitos para infraestrutura">
+  <meta property="og:description" content="Postes e cruzetas em PRFV para infraestrutura de energia, iluminação e telecomunicações.">
+  <meta property="og:image" content="assets/img/empresa-fabrica.jpg">
+  <link rel="icon" type="image/png" href="LogoEcofibra_512px_512px.png">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            eco: { DEFAULT: '#068042', dark: '#04562D', soft: '#E6F3EB' },
+            gold: { DEFAULT: '#EFAC1D' }
+          },
+          fontFamily: {
+            display: ['Archivo', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            sans: ['"IBM Plex Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace']
+          },
+          maxWidth: { content: '1240px' }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <noscript>
+    <style>
+      .site-header { background: #fff !important; border-bottom-color: #E2E8F0 !important; }
+      .site-header .logo-light { display: none !important; }
+      .site-header .logo-dark { display: block !important; }
+      .site-header .nav-link { color: #475569 !important; }
+      .site-header .lang-btn { color: #94A3B8 !important; }
+      .site-header .lang-btn[aria-pressed="true"] { color: #0F172A !important; }
+      .site-header .lang-sep { color: #CBD5E1 !important; }
+      .site-header .menu-toggle { border-color: #E2E8F0 !important; color: #0F172A !important; }
+      .hero-video { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body class="bg-white font-sans text-slate-900 antialiased">
+
+  <a href="#main" class="skip-link">Ir para o conteúdo</a>
+
+  <!-- ============ HEADER (transparente sobre o hero → sólido no scroll) ============ -->
+  <header id="site-header" class="site-header is-overlay">
+    <div class="mx-auto max-w-content px-6 lg:px-10">
+      <div class="flex h-16 items-center justify-between lg:h-20">
+        <a href="#" class="flex items-center" aria-label="Ecofibra — página inicial">
+          <img src="logo-white.png" alt="Ecofibra" width="1019" height="268" class="logo-light h-7 w-auto lg:h-8">
+          <img src="logo@300x-1.png" alt="Ecofibra" width="273" height="98" class="logo-dark h-7 w-auto lg:h-8">
+        </a>
+
+        <nav aria-label="Navegação principal" class="hidden items-center gap-8 lg:flex">
+          <a href="#segmentos" class="nav-link">Segmentos</a>
+          <a href="#produtos" class="nav-link">Produtos</a>
+          <a href="#noticias" class="nav-link">Notícias</a>
+          <a href="#empresa" class="nav-link">Empresa</a>
+        </nav>
+
+        <div class="flex items-center gap-4 lg:gap-6">
+          <div class="lang-group hidden items-center gap-1 sm:flex" role="group" aria-label="Selecionar idioma">
+            <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
+            <span class="lang-sep">|</span>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+
+          <a href="#contato" class="btn-primary hidden sm:inline-flex">
+            Contato
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+          </a>
+
+          <button id="menu-toggle" type="button" class="menu-toggle inline-flex h-10 w-10 items-center justify-center lg:hidden" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu">
+            <span class="menu-icon" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white lg:hidden">
+      <nav aria-label="Navegação mobile" class="mx-auto flex max-w-content flex-col px-6">
+        <a href="#segmentos" class="mobile-link">Segmentos</a>
+        <a href="#produtos" class="mobile-link">Produtos</a>
+        <a href="#noticias" class="mobile-link">Notícias</a>
+        <a href="#empresa" class="mobile-link">Empresa</a>
+        <div class="flex items-center justify-between py-5">
+          <div class="lang-group flex items-center gap-1" role="group" aria-label="Selecionar idioma">
+            <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
+            <span class="lang-sep">|</span>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a href="#contato" class="btn-primary">Contato</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO — VÍDEO FULL-WIDTH ============ -->
+    <section class="hero" aria-label="Vídeo institucional da Ecofibra">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" poster="assets/video/hero-poster.jpg" data-src="assets/video/hero.mp4" muted loop playsinline preload="none" tabindex="-1"></video>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="mx-auto w-full max-w-content px-6 lg:px-10">
+          <div class="hero-content">
+            <p class="eyebrow eyebrow--light">Fabricação nacional de PRFV — desde 2009</p>
+            <h1 class="h1 hero-title">Postes e cruzetas em PRFV para a infraestrutura que não pode falhar.</h1>
+            <p class="hero-lead">
+              Projetamos e fabricamos soluções em compósito de fibra de vidro para distribuição e
+              transmissão de energia, iluminação e telecomunicações. Filament winding e pultrusão
+              totalmente automatizados, com engenharia e equipamentos desenvolvidos internamente.
+            </p>
+            <div class="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
+              <a href="#contato" class="btn-primary btn-lg">
+                Solicitar orçamento técnico
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+              <a href="assets/docs/catalogo-ecofibra-pt.pdf" download class="btn-ghost btn-lg">
+                Baixar catálogo
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v8m0 0 3-3m-3 3L5 7M3 13h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="mx-auto max-w-content px-6 lg:px-10">
+          <div class="flex items-center justify-between gap-4 py-3">
+            <a href="#indicadores" class="hero-scroll">Role para explorar <span aria-hidden="true">↓</span></a>
+            <div class="flex items-center gap-4">
+              <span class="hero-credit hidden sm:inline">Vídeo institucional · Ecofibra</span>
+              <button id="video-toggle" type="button" class="video-toggle" aria-label="Pausar vídeo" hidden>
+                <svg class="icon-pause" width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3" height="10"/><rect x="8" y="2" width="3" height="10"/></svg>
+                <svg class="icon-play" width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M4 2.5v9l8-4.5z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MÉTRICAS ============ -->
+    <section id="indicadores" aria-label="Indicadores da empresa" class="bg-white">
+      <div class="mx-auto max-w-content px-6 lg:px-10">
+        <dl class="metrics">
+          <div class="metric">
+            <dt class="label">Fundação e início da operação</dt>
+            <dd class="num">2009</dd>
+          </div>
+          <div class="metric">
+            <dt class="label">Mais leve que o aço</dt>
+            <dd class="num">83%</dd>
+          </div>
+          <div class="metric">
+            <dt class="label">Fabricação e equipamentos nacionais</dt>
+            <dd class="num">100%</dd>
+          </div>
+          <div class="metric">
+            <dt class="label">Segmentos de aplicação</dt>
+            <dd class="num">08</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ÁREAS DE ATUAÇÃO ============ -->
+    <section id="segmentos" class="section border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-content px-6 lg:px-10">
+        <div class="section-head">
+          <div class="section-head-main">
+            <p class="eyebrow">Áreas de atuação</p>
+            <h2 class="h2 mt-6">Compósitos aplicados à infraestrutura crítica.</h2>
+          </div>
+          <p class="lead section-head-aside">
+            Do poste de distribuição ao mastro especial, cada linha é projetada para resistir a
+            ambientes severos com baixa manutenção e instalação simplificada.
+          </p>
+        </div>
+
+        <div class="areas-grid mt-12">
+          <a href="#" class="area-card reveal" data-page="segmentos/distribuicao-de-energia">
+            <span class="area-media"><img src="assets/img/seg-distribuicao.jpg" alt="Poste de distribuição de energia em rede aérea" width="1200" height="800" loading="lazy" decoding="async"></span>
+            <span class="area-body">
+              <span class="area-num">01</span>
+              <span class="area-title">Distribuição de energia</span>
+              <span class="area-desc">Postes e cruzetas para redes aéreas de média e baixa tensão.</span>
+              <span class="area-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+            </span>
+          </a>
+
+          <a href="#" class="area-card reveal" data-page="segmentos/transmissao-de-energia">
+            <span class="area-media"><img src="assets/img/seg-transmissao.jpg" alt="Torres de transmissão de energia em linha de alta tensão" width="1200" height="800" loading="lazy" decoding="async"></span>
+            <span class="area-body">
+              <span class="area-num">02</span>
+              <span class="area-title">Transmissão de energia</span>
+              <span class="area-desc">Estruturas de alta rigidez para linhas de transmissão.</span>
+              <span class="area-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+            </span>
+          </a>
+
+          <a href="#" class="area-card reveal" data-page="segmentos/iluminacao-publica">
+            <span class="area-media"><img src="assets/img/seg-iluminacao-publica.jpg" alt="Iluminação pública em via urbana à noite" width="1200" height="800" loading="lazy" decoding="async"></span>
+            <span class="area-body">
+              <span class="area-num">03</span>
+              <span class="area-title">Iluminação pública</span>
+              <span class="area-desc">Postes para vias urbanas com instalação rápida e segura.</span>
+              <span class="area-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+            </span>
+          </a>
+
+          <a href="#" class="area-card reveal" data-page="segmentos/iluminacao-privada">
+            <span class="area-media"><img src="assets/img/seg-iluminacao-privada.jpg" alt="Poste e luminária em área privada arborizada" width="1200" height="800" loading="lazy" decoding="async"></span>
+            <span class="area-body">
+              <span class="area-num">04</span>
+              <span class="area-title">Iluminação privada</span>
+              <span class="area-desc">Soluções para condomínios, indústrias e áreas privadas.</span>
+              <span class="area-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+            </span>
+          </a>
+
+          <a href="#" class="area-card reveal" data-page="segmentos/postes-em-prfv-para-rodovias">
+            <span class="area-media"><img src="assets/img/seg-rodovias.jpg" alt="Rodovia iluminada durante a noite" width="1200" height="800" loading="lazy" decoding="async"></span>
+            <span class="area-body">
+              <span class="area-num">05</span>
+              <span class="area-title">Iluminação de rodovias</span>
+              <span class="area-desc">Estruturas para rodovias e vias de grande extensão.</span>
+              <span class="area-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+            </span>
+          </a>
+
+          <a href="#" class="area-card reveal" data-page="segmentos/telecomunicacoes">
+            <span class="area-media"><img src="assets/img/seg-telecom.jpg" alt="Torre de telecomunicações com antenas" width="1200" height="800" loading="lazy" decoding="async"></span>
+            <span class="area-body">
+              <span class="area-num">06</span>
+              <span class="area-title">Telecomunicações</span>
+              <span class="area-desc">Postes e mastros para redes de telecomunicações.</span>
+              <span class="area-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+            </span>
+          </a>
+
+          <a href="#" class="area-card reveal" data-page="segmentos/compostios-para-industria">
+            <span class="area-media"><img src="assets/img/seg-industria.jpg" alt="Peça em material compósito de fibra" width="1200" height="800" loading="lazy" decoding="async"></span>
+            <span class="area-body">
+              <span class="area-num">07</span>
+              <span class="area-title">Compósitos para indústria</span>
+              <span class="area-desc">Perfis pultrudados, guarda-corpos e estruturas industriais.</span>
+              <span class="area-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+            </span>
+          </a>
+
+          <a href="#" class="area-card reveal" data-page="segmentos/aplicacoes-especiais">
+            <span class="area-media"><img src="assets/img/seg-especiais.jpg" alt="Antena instalada em cobertura para aplicações especiais" width="1200" height="800" loading="lazy" decoding="async"></span>
+            <span class="area-body">
+              <span class="area-num">08</span>
+              <span class="area-title">Aplicações especiais</span>
+              <span class="area-desc">Radiodifusão, rooftop, mastros para bandeiras e projetos sob medida.</span>
+              <span class="area-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUTOS / CATÁLOGO ============ -->
+    <section id="produtos" class="catalog-band">
+      <div class="mx-auto max-w-content px-6 lg:px-10">
+        <div class="grid items-center gap-8 py-12 lg:grid-cols-12 lg:py-14">
+          <div class="lg:col-span-8">
+            <p class="eyebrow">Produtos</p>
+            <h2 class="catalog-title mt-4">Postes · Cruzetas · Perfis pultrudados</h2>
+            <p class="mt-3 max-w-[60ch] text-[15px] leading-relaxed text-slate-600">
+              Conheça a linha completa de produtos em PRFV, com especificações técnicas, dimensões
+              e aplicações para cada segmento de infraestrutura.
+            </p>
+          </div>
+          <div class="lg:col-span-4 lg:justify-self-end">
+            <a href="assets/docs/catalogo-ecofibra-pt.pdf" download class="btn-primary btn-lg w-full justify-center sm:w-auto">
+              Baixar catálogo
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v8m0 0 3-3m-3 3L5 7M3 13h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+            </a>
+            <p class="mt-2 text-center font-mono text-[10px] uppercase tracking-[0.14em] text-slate-500 sm:text-left">PDF · 6,5 MB · Português</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EMPRESA / GOVERNANÇA ============ -->
+    <section id="empresa" class="bg-slate-900 py-24 text-white lg:py-32">
+      <div class="mx-auto max-w-content px-6 lg:px-10">
+        <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+          <div class="reveal lg:col-span-5">
+            <figure class="empresa-media">
+              <img src="assets/img/empresa-fabrica.jpg" alt="Área industrial da fábrica da Ecofibra" width="1200" height="800" loading="lazy" decoding="async" class="h-full w-full object-cover">
+            </figure>
+          </div>
+
+          <div class="reveal lg:col-span-7">
+            <p class="eyebrow eyebrow--dark">A empresa</p>
+            <h2 class="h2 h2--light mt-6">Engenharia verticalizada, do projeto ao controle de processo.</h2>
+            <p class="mt-6 max-w-[56ch] text-[1.05rem] leading-relaxed text-slate-300">
+              Criada em 2009 para atender o mercado brasileiro de postes e cruzetas em PRFV, a
+              Ecofibra desenvolve internamente seus equipamentos e sistemas de controle — da
+              filament winding à pultrusão — para garantir projeto, confiabilidade e repetibilidade
+              em cada peça.
+            </p>
+            <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-400">
+              <span>Governance</span>
+              <span class="text-white/20">/</span>
+              <span>Certificações</span>
+              <span class="text-white/20">/</span>
+              <span>Sustentabilidade</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal mt-14">
+          <div class="pillars">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <h3 class="pillar-title">Engenharia própria</h3>
+              <p class="pillar-desc">Equipamentos e processos desenvolvidos internamente.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <h3 class="pillar-title">Processo automatizado</h3>
+              <p class="pillar-desc">Filament winding e pultrusão totalmente controlados.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">03</span>
+              <h3 class="pillar-title">Qualidade e rastreabilidade</h3>
+              <p class="pillar-desc">Controle dimensional e ensaios ao longo da produção.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">04</span>
+              <h3 class="pillar-title">Fabricação nacional</h3>
+              <p class="pillar-desc">Planta na região metropolitana de Curitiba, PR.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CASES / CLIENTES ============ -->
+    <section id="cases" class="section border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-content px-6 lg:px-10">
+        <div class="section-head">
+          <div class="section-head-main">
+            <p class="eyebrow">Cases &amp; clientes</p>
+            <h2 class="h2 mt-6">Resultados em campo.</h2>
+          </div>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+          <article class="reveal border border-slate-200 bg-white p-8">
+            <div class="flex items-center justify-between gap-4">
+              <span class="font-mono text-[11px] tracking-[0.16em] text-slate-400">CASE 01</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-slate-400">Rede de distribuição — PR</span>
+            </div>
+            <p class="mt-8 font-display text-5xl font-extrabold tracking-[-0.02em] text-slate-900">−40%</p>
+            <p class="mt-1 text-sm text-slate-500">tempo de instalação</p>
+            <p class="mt-6 text-[15px] leading-relaxed text-slate-600">
+              Substituição de postes por PRFV reduziu o peso da estrutura e exigiu menos
+              equipamento de içamento nas frentes de obra.
+            </p>
+            <p class="mt-6 font-mono text-[10px] uppercase tracking-[0.14em] text-slate-400">Dados ilustrativos</p>
+          </article>
+
+          <article class="reveal border border-slate-200 bg-white p-8">
+            <div class="flex items-center justify-between gap-4">
+              <span class="font-mono text-[11px] tracking-[0.16em] text-slate-400">CASE 02</span>
+              <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-slate-400">Iluminação pública — SC</span>
+            </div>
+            <p class="mt-8 font-display text-5xl font-extrabold tracking-[-0.02em] text-slate-900">−60%</p>
+            <p class="mt-1 text-sm text-slate-500">peso por poste</p>
+            <p class="mt-6 text-[15px] leading-relaxed text-slate-600">
+              Instalação simplificada em vias de difícil acesso, com menor demanda de manutenção
+              ao longo do ciclo de vida.
+            </p>
+            <p class="mt-6 font-mono text-[10px] uppercase tracking-[0.14em] text-slate-400">Dados ilustrativos</p>
+          </article>
+        </div>
+
+        <div class="reveal mt-16">
+          <p class="font-mono text-[11px] uppercase tracking-[0.16em] text-slate-500">Setores e parceiros</p>
+          <div class="mt-6 grid grid-cols-2 border-l border-t border-slate-200 sm:grid-cols-3 lg:grid-cols-5">
+            <div class="client-slot"><span class="client-mark" aria-hidden="true"></span><span>Concessionária</span></div>
+            <div class="client-slot"><span class="client-mark" aria-hidden="true"></span><span>Iluminação</span></div>
+            <div class="client-slot"><span class="client-mark" aria-hidden="true"></span><span>Telecom</span></div>
+            <div class="client-slot"><span class="client-mark" aria-hidden="true"></span><span>Indústria</span></div>
+            <div class="client-slot"><span class="client-mark" aria-hidden="true"></span><span>Municipal</span></div>
+          </div>
+          <p class="mt-3 font-mono text-[10px] uppercase tracking-[0.14em] text-slate-400">Espaço reservado para logotipos monocromáticos</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BLOG / NOTÍCIAS ============ -->
+    <section id="noticias" class="section bg-slate-50">
+      <div class="mx-auto max-w-content px-6 lg:px-10">
+        <div class="section-head">
+          <div class="section-head-main">
+            <p class="eyebrow">Notícias</p>
+            <h2 class="h2 mt-6">Conteúdo e bastidores da engenharia em PRFV.</h2>
+          </div>
+          <a href="#" class="link-arrow section-head-aside">
+            Ver todas as notícias
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+          </a>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <article class="post-card reveal">
+            <a href="#" class="post-link">
+              <span class="post-media"><img src="assets/img/blog-postes.jpg" alt="Subestação e rede elétrica ao amanhecer" width="1200" height="800" loading="lazy" decoding="async"></span>
+              <span class="post-body">
+                <span class="post-meta">Infraestrutura <span aria-hidden="true">·</span> Nov 2024</span>
+                <span class="post-title">10 milhões de postes em situação crítica no Brasil: o PRFV como solução definitiva</span>
+                <span class="post-more">Ler artigo <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="post-card reveal">
+            <a href="#" class="post-link">
+              <span class="post-media"><img src="assets/img/blog-jec.jpg" alt="Feira internacional de compósitos com estandes" width="1200" height="800" loading="lazy" decoding="async"></span>
+              <span class="post-body">
+                <span class="post-meta">Eventos <span aria-hidden="true">·</span> 2024</span>
+                <span class="post-title">Ecofibra na JEC World 2024: novos passos para o futuro dos compósitos</span>
+                <span class="post-more">Ler artigo <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+              </span>
+            </a>
+          </article>
+
+          <article class="post-card reveal">
+            <a href="#" class="post-link">
+              <span class="post-media"><img src="assets/img/blog-cidades.jpg" alt="Rede de conexões representando cidades inteligentes" width="1200" height="800" loading="lazy" decoding="async"></span>
+              <span class="post-body">
+                <span class="post-meta">Cidades inteligentes <span aria-hidden="true">·</span> Jul 2024</span>
+                <span class="post-title">Por que os postes em PRFV ganham espaço na iluminação pública das cidades inteligentes</span>
+                <span class="post-more">Ler artigo <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg></span>
+              </span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL / CONTATO ============ -->
+    <section id="contato" class="border-t border-slate-200 bg-white py-24 lg:py-28">
+      <div class="mx-auto max-w-content px-6 lg:px-10">
+        <div class="grid items-end gap-10 lg:grid-cols-12">
+          <div class="reveal lg:col-span-7">
+            <p class="eyebrow">Contato</p>
+            <h2 class="h2 mt-6">Vamos especificar a solução certa para a sua obra.</h2>
+          </div>
+          <div class="reveal lg:col-span-5 lg:justify-self-end">
+            <p class="max-w-[46ch] text-[15px] leading-relaxed text-slate-600">
+              Fale com o nosso time técnico para dimensionamento, disponibilidade de produtos e
+              projetos especiais em compósitos de fibra de vidro.
+            </p>
+            <div class="mt-7 flex flex-wrap items-center gap-x-7 gap-y-4">
+              <a href="tel:+554136261531" class="btn-primary btn-lg">
+                Falar com especialista
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+              <a href="assets/docs/catalogo-ecofibra-pt.pdf" download class="link-arrow">
+                Baixar catálogo
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2v8m0 0 3-3m-3 3L5 7M3 13h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
+              </a>
+            </div>
+            <p class="mt-6 font-mono text-[11px] uppercase tracking-[0.14em] text-slate-500">+55 41 3626-1531 · Curitiba – PR</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-slate-900 text-slate-400">
+    <div class="mx-auto max-w-content px-6 py-16 lg:px-10 lg:py-20">
+      <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <img src="logo-white.png" alt="Ecofibra" width="1019" height="268" class="h-8 w-auto">
+          <p class="mt-6 max-w-[34ch] text-sm leading-relaxed">
+            Compósitos de fibra de vidro para infraestrutura de energia, iluminação e
+            telecomunicações.
+          </p>
+          <div class="mt-8 space-y-4 text-sm">
+            <div>
+              <span class="footer-label">Fábrica</span>
+              <p class="mt-1 leading-relaxed">Pedro Rafael da Rocha, 99 – B — Campo do Capão<br>Mandirituba – PR · 83806-212</p>
+            </div>
+            <div>
+              <span class="footer-label">Escritório</span>
+              <p class="mt-1 leading-relaxed">Rua Padre Anchieta, 2454, cj. 906<br>Curitiba – PR · 80730-001</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navegação</h3>
+          <ul class="mt-5 space-y-3 text-sm">
+            <li><a href="#segmentos" class="footer-link">Segmentos</a></li>
+            <li><a href="#produtos" class="footer-link">Produtos</a></li>
+            <li><a href="#cases" class="footer-link">Cases</a></li>
+            <li><a href="#noticias" class="footer-link">Notícias</a></li>
+            <li><a href="#" class="footer-link">Trabalhe conosco</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contato</h3>
+          <ul class="mt-5 space-y-3 text-sm">
+            <li><a href="tel:+554136261531" class="footer-link">+55 41 3626-1531</a></li>
+            <li><a href="#contato" class="footer-link">Solicitar orçamento</a></li>
+            <li><a href="https://www.linkedin.com/company/ecofibracompositos/" class="footer-link" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/ecofibra.compositos/" class="footer-link" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Governança</h3>
+          <ul class="mt-5 space-y-3 text-sm">
+            <li><a href="#" class="footer-link">Ética e conduta</a></li>
+            <li><a href="#" class="footer-link">Política de privacidade</a></li>
+            <li><a href="#" class="footer-link">Certificações</a></li>
+            <li><a href="#" class="footer-link">Sustentabilidade</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-16 flex flex-col justify-between gap-3 border-t border-white/10 pt-8 text-xs sm:flex-row">
+        <span>® Ecofibra 2026 — Todos os direitos reservados.</span>
+        <span class="font-mono uppercase tracking-[0.14em] text-slate-500">PRFV · Filament winding &amp; Pultrusão</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
